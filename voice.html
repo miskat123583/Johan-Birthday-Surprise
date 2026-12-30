@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Rose For Johan ❤️</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 30px 15px;
+            background: linear-gradient(135deg, #180b18, #351020, #170b19);
+            color: white;
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 30px auto;
+            padding: 25px;
+        }
+
+        h1 {
+            color: #ff758f;
+            font-size: 30px;
+        }
+
+        .subtitle {
+            color: #f5cbd5;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .rose-message {
+            margin-top: 35px;
+        }
+
+        .rose-message img {
+            display: block;
+            width: 100%;
+            max-width: 550px;
+            margin: 25px auto;
+            border-radius: 18px;
+            box-shadow: 0 0 30px rgba(255, 70, 110, 0.4);
+            opacity: 0;
+            transform: scale(0.6);
+            animation: roseBloom 2.5s ease forwards;
+        }
+
+        @keyframes roseBloom {
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .rose-message p {
+            color: #ffe0e8;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .heart {
+            color: #ff5277;
+            font-size: 25px;
+            margin-top: 25px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #c93657;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>One Rose Every Birthday 🌹</h1>
+
+        <p class="subtitle">
+            A special birthday surprise for someone special.
+            This little rose carries lots of love.
+        </p>
+
+        <div class="rose-message">
+
+            <img src="images/johan_rose_laptop.jpg"
+                 alt="A special birthday surprise for Johan">
+
+            <p>
+                Every birthday, I promise to give you
+                one rose. A little flower, with lots of love. ❤️
+            </p>
+
+            <p>
+                May every year bring you happiness,
+                beautiful memories and endless smiles.
+            </p>
+
+        </div>
+
+<div class="voice-message">
+    <h2>💌 A Special Message for You</h2>
+    <p>Listen to my voice, Johan ❤️</p>
+
+    <audio controls>
+        <source src="Voice_011.mp3" type="audio/mpeg">
+    </audio>
+</div>
+        <div class="heart">❤️ ❤️ ❤️</div>
+
+        <a href="letter.html" class="back-button">
+            Back to My Letter
+        </a>
+
+    </div>
+
+</body>
+</html>
